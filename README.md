@@ -31,7 +31,7 @@ madhumitha = {
     "publications": 5,  # IEEE ISCAS · npj Wireless · ACL · EACL · CEUR
     "focus"       : ["RAG Pipelines", "LLM Fine-Tuning", "NLP", "5G ISAC"],
     "looking_for" : "ML Engineer / NLP Engineer roles in Singapore",
-    "available"   : "From November 2026"
+    "available"   : "Immediately"
 }
 ```
 
@@ -56,7 +56,7 @@ madhumitha = {
 
 > 🤖 Building multi-agent AI systems with LangGraph — planner, critic feedback loops, grounding verification
 >
-> 🎯 Actively applying for ML Engineer / NLP Engineer roles in Singapore (available Nov 2026)
+> 🎯 Actively applying for ML Engineer / NLP Engineer roles in Singapore (available immediately)
 
 ---
 
@@ -105,22 +105,60 @@ madhumitha = {
 
 ## 📌 Featured Projects
 
+### 🤖 Agentic AI & LLM Systems
+
+| Project | Description | Results |
+|---------|-------------|---------|
+| [Multi-Agent Researcher](https://github.com/madhumitha-murthy/multi-agent-researcher) | LangGraph multi-agent system: planner → parallel collectors → critic feedback loop → writer · Gemini function calling · 5 tools · embedding grounding check | **21 tests · 82-90% grounding** |
+| [SOC Alert Triage Agent](https://github.com/madhumitha-murthy/soc-alert-triage-agent) | LangGraph ReAct agent for SOC alert triage · Gemini · MITRE ATT&CK mapping · Sigma rule matching · 160-alert golden set evaluation | **75% precision · 100% severity acc** |
+| [Tech News Agent](https://github.com/madhumitha-murthy/tech-news-agent) | Automated tech news pipeline + ReAct research agent · Gemini function calling · 4 tools · grounding verification | **ReAct agent · auto grounding** |
+| [CV Lifecycle Agent](https://github.com/madhumitha-murthy/cv-lifecycle-agent) | Agentic CV platform: Gemini orchestrator → data/train/eval/deploy/monitor agents · YOLOv8 · ONNX · gRPC · Streamlit | **End-to-end automated pipeline** |
+| [Next-Best-Product Recommender](https://github.com/madhumitha-murthy/next-best-product-recommender) | Uplift-aware banking copilot: LangGraph ReAct agent · T-Learner causal uplift · ALS + LightGBM ranker · RAG pitch gen · Streamlit dashboard | **Causal uplift · AUUC · Qini** |
+
 ### 🔥 Production ML Systems
 
 | Project | Description | Results |
 |---------|-------------|---------|
-| [🤖 Multi-Agent Researcher](https://github.com/madhumitha-murthy/multi-agent-researcher) | LangGraph multi-agent system: planner → parallel collectors → critic feedback loop → writer · Gemini function calling · 5 tools · embedding grounding check | **21 tests · 82-90% grounding** |
-| [📰 Tech News Agent](https://github.com/madhumitha-murthy/tech-news-agent) | Automated tech news pipeline + ReAct research agent · Gemini function calling · 4 tools · grounding verification | **ReAct agent · auto grounding** |
-| [📄 RAG Document Q&A API](https://github.com/madhumitha-murthy/rag-document-qa) | PDF → section-aware chunking → FAISS → Groq Llama 3.3-70B → FastAPI · AWS S3 + EC2 · MLflow | **64% recall · 0.63s latency** |
-| [⚡ LLM Fine-Tuning with LoRA](https://github.com/madhumitha-murthy/llm-finetuning-lora) | DistilBERT + LoRA/PEFT on FinancialPhraseBank · FastAPI on AWS EC2 · MLflow A/B tracking | **F1=0.846 · 98.7% param reduction** |
-| [📈 Time-Series Anomaly Detection](https://github.com/madhumitha-murthy/timeseries-anomaly-detection) | LSTM Autoencoder vs Isolation Forest on NASA SMAP · FastAPI REST endpoint · Docker | **F1=0.73 · ~12ms latency** |
+| [RAG Document Q&A API](https://github.com/madhumitha-murthy/rag-document-qa) | PDF → section-aware chunking → FAISS → Groq Llama 3.3-70B → FastAPI · AWS S3 + EC2 · MLflow | **64% recall · 0.63s latency** |
+| [Payment Risk Dashboard](https://github.com/madhumitha-murthy/payment-dashboard) | Full-stack fintech: 4 Spring Boot microservices + React + LSTM Autoencoder risk scoring + Groq LLM explainability · PostgreSQL + MongoDB · Docker | **Hybrid ML/rule scoring · GenAI explain** |
+| [Time-Series Anomaly Detection](https://github.com/madhumitha-murthy/timeseries-anomaly-detection) | LSTM Autoencoder vs Isolation Forest on NASA SMAP · FastAPI REST endpoint · Docker | **F1=0.73 · ~12ms latency** |
+| [Graph Fraud Detection](https://github.com/madhumitha-murthy/graph-fraud-detection) | GraphSAGE + Graph Autoencoder on Elliptic Bitcoin (203K nodes) · Neo4j fraud ring queries · ensemble scoring · FastAPI · Docker | **F1=0.85 · AUC-ROC=0.97** |
+| [Industrial Defect Detection](https://github.com/madhumitha-murthy/mvtec-defect-detection) | ResNet18 fine-tuned on MVTec AD + scikit-image preprocessing · FastAPI · MLflow · Docker · CI/CD | **40+ tests · class-weighted loss** |
+
+### 🧠 NLP & LLM Fine-Tuning
+
+| Project | Description | Results |
+|---------|-------------|---------|
+| [LLM Fine-Tuning with LoRA](https://github.com/madhumitha-murthy/llm-finetuning-lora) | DistilBERT + LoRA/PEFT on FinancialPhraseBank · FastAPI on AWS EC2 · MLflow A/B tracking | **F1=0.846 · 98.7% param reduction** |
+| [Customer Service LLM (SFT + DPO)](https://github.com/madhumitha-murthy/cs-llm-finetuning) | Qwen2.5-0.5B: LoRA SFT → DPO alignment → INT4 NF4 quantisation · FastAPI · MLflow · Docker | **ROUGE-L: 0.109→0.409 · 1.75% params** |
+| [Multilingual CS Translation](https://github.com/madhumitha-murthy/multilingual-cs-translation) | 6-language SEA customer service: NLLB-200 translation + auto-detect + fine-tuned Qwen2.5 LLM · BLEU evaluation · FastAPI | **6 languages · end-to-end pipeline** |
+| [Depression Detection (NLP)](https://github.com/madhumitha-murthy/Depression_Detection) | Transformer models to detect levels of depression from social media text | **ACL 2023 publication** |
+
+### 📊 Quantitative & Graph ML
+
+| Project | Description | Results |
+|---------|-------------|---------|
+| [Order Flow Signal Research](https://github.com/madhumitha-murthy/orderflow-signal-research) | Trade-volume imbalance → short-horizon return prediction · 800M trades · walk-forward validation · C++ pybind11 (130-682x speedup) · Ridge/Logistic/LightGBM | **IC ~0.04 · honest null result** |
+| [Graph Recommendation + Integrity](https://github.com/madhumitha-murthy/graph-rec-integrity) | LightGCN on Amazon Reviews · graph-based recommendation with integrity signals · FastAPI · MLflow · Docker | **GNN recommendation system** |
+
+### 👁️ Computer Vision
+
+| Project | Description | Results |
+|---------|-------------|---------|
+| [Mask R-CNN Instance Segmentation](https://github.com/madhumitha-murthy/mask-rcnn-segmentation) | Mask R-CNN on MS-COCO for intelligent transportation — pixel-level detection of vehicles, pedestrians, traffic infrastructure | **80 COCO classes · IoU evaluation** |
+
+### 🎮 Reinforcement Learning
+
+| Project | Description | Results |
+|---------|-------------|---------|
+| [RL Dynamic Obstacle Avoidance](https://github.com/madhumitha-murthy/rl-dynamic-obstacle-avoidance) | Multi-agent safe RL: SAC/PPO/TD3 · Lagrangian constrained optimisation · curriculum learning · Gymnasium · 48 tests | **56% success · safe RL +7%** |
 
 ### 🔬 Research Projects
 
 | Project | Description | Results |
 |---------|-------------|---------|
-| [📡 5G ISAC Digital Twin](https://github.com/madhumitha-murthy/ISAC-Intelligent-Transportation-) | Physics-accurate 3D urban simulation for vehicle sensing using NVIDIA Sionna ray tracing | **IEEE ISCAS 2026 · npj Wireless** |
-| [🌐 Fake News Detection](https://github.com/madhumitha-murthy/fake_news_detection) | Multilingual misinformation detection in Dravidian languages — XLM-RoBERTa, mBERT, ALBERT | **Macro-F1: 0.84 · 3rd globally** |
+| [5G ISAC Digital Twin](https://github.com/madhumitha-murthy/ISAC-Intelligent-Transportation-) | Physics-accurate 3D urban simulation for vehicle sensing using NVIDIA Sionna ray tracing | **IEEE ISCAS 2026 · npj Wireless** |
+| [Fake News Detection](https://github.com/madhumitha-murthy/fake_news_detection) | Multilingual misinformation detection in Dravidian languages — XLM-RoBERTa, mBERT, ALBERT | **Macro-F1: 0.84 · 3rd globally** |
 
 ---
 
@@ -138,6 +176,6 @@ madhumitha = {
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e40af,50:1e3a8a,100:0d1117&height=100&section=footer"/>
 
-*📍 Singapore · Open to ML Engineer and NLP Engineer roles · Available November 2026*
+*📍 Singapore · Open to ML Engineer and NLP Engineer roles · Available Immediately*
 
 </div>
