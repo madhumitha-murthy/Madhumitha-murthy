@@ -2,10 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1e3a8a,100:1e40af&height=200&section=header&text=Madhumitha%20Murthy&fontSize=50&fontColor=ffffff&fontAlignY=38&desc=ML%20Engineer%20%C2%B7%20NLP%20%C2%B7%20LLMs%20%C2%B7%20Production%20ML&descAlignY=58&descSize=18" />
 
-<br/>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=60A5FA&center=true&vCenter=true&width=700&lines=Building+production-ready+ML+systems+%F0%9F%9A%80;RAG+Pipelines+%C2%B7+LLM+Fine-Tuning+%C2%B7+NLP;5+Peer-Reviewed+Publications+%F0%9F%93%84;MSc+@+NTU+Singapore+%C2%B7+Research+@+A*STAR" alt="Typing SVG" />
-
 <br/><br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Madhumitha%20Murthy-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madhumitha-murthy-4801b7223)
@@ -21,85 +17,17 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
-```python
-madhumitha = {
-    "role"        : "ML Engineer · NLP Engineer",
-    "education"   : "MSc Signal Processing & ML @ NTU Singapore (Jun 2026)",
-    "research"    : "Research Officer @ IAIC, A*STAR (Jun–Oct 2026)",
-    "publications": 5,  # IEEE ISCAS · npj Wireless · ACL · EACL · CEUR
-    "focus"       : ["RAG Pipelines", "LLM Fine-Tuning", "NLP", "5G ISAC"],
-    "looking_for" : "ML Engineer / NLP Engineer roles in Singapore",
-    "available"   : "Immediately"
-}
-```
+ML Engineer in Singapore. I build production ML systems — from multi-agent LLM pipelines to graph fraud detection to 5G digital twins.
 
----
+**MSc Signal Processing & ML** @ NTU Singapore · **Research Officer** @ A*STAR IAIC
 
-## 🏆 Highlights
+📄 **5 publications** — first-authored IEEE ISCAS · co-authored npj Wireless (Nature) · ACL · EACL · CEUR
+🥇 **1st / 70,000** — Zoho Cliq-Trix 2024 · **3rd globally** — EACL 2024 Fake News Detection
+🔧 **20 projects** — agentic AI · LLM fine-tuning · graph ML · computer vision · reinforcement learning · quant research
 
-<div align="center">
-
-| 🎖️ | Achievement |
-|:---:|---|
-| 📄 | **5 Peer-Reviewed Publications** — IEEE ISCAS · npj Wireless (Nature) · ACL · EACL · CEUR |
-| 🥇 | **1st Place — Zoho Cliq-Trix 2024** — Out of 70,000 participants · ₹1,00,000 prize · Published to marketplace |
-| 🌍 | **3rd Place Globally — EACL 2024** — Fake News Detection · Macro-F1: 0.84 |
-| 🔬 | **A\*STAR Research Officer** — 5G ISAC Digital Twin · First-authored IEEE + co-authored Nature publication |
-
-</div>
-
----
-
-## ⚡ Currently Building
-
-> 🤖 Building multi-agent AI systems with LangGraph — planner, critic feedback loops, grounding verification
->
-> 🎯 Actively applying for ML Engineer / NLP Engineer roles in Singapore (available immediately)
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-
-**ML / Deep Learning**
-
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-**NLP & LLMs**
-
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![FAISS](https://img.shields.io/badge/FAISS-Vector%20DB-0057B7?style=flat-square)
-![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Gen-1e40af?style=flat-square)
-![LoRA](https://img.shields.io/badge/LoRA%2FPEFT-Parameter%20Efficient-7c3aed?style=flat-square)
-
-**MLOps & Deployment**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**Signal Processing & Simulation**
-
-![NVIDIA Sionna](https://img.shields.io/badge/NVIDIA%20Sionna-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-
-</div>
+Currently building multi-agent systems with LangGraph and looking for ML / AI Engineer roles.
 
 ---
 
@@ -169,6 +97,49 @@ madhumitha = {
 - 📰 **EACL 2024** — [Fake News Detection Using Deep Learning Models in Dravidian Languages](https://aclanthology.org/2024.dravidianlangtech-1.25)
 - 📰 **FIRE 2023** — [Sarcasm Detection in Dravidian Languages using Transformer Models](https://ceur-ws.org/Vol-3681/T5-9.pdf)
 - 📰 **ACL 2023** — [Transformer Models to Detect Levels of Depression from Social Media Text](https://aclanthology.org/2023.ltedi-1.0)
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+
+**ML / Deep Learning**
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+
+**NLP & LLMs**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![FAISS](https://img.shields.io/badge/FAISS-Vector%20DB-0057B7?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-Retrieval%20Augmented%20Gen-1e40af?style=flat-square)
+![LoRA](https://img.shields.io/badge/LoRA%2FPEFT-Parameter%20Efficient-7c3aed?style=flat-square)
+
+**MLOps & Deployment**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-EC2%20%7C%20S3-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Signal Processing & Simulation**
+
+![NVIDIA Sionna](https://img.shields.io/badge/NVIDIA%20Sionna-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
+
+</div>
 
 ---
 
